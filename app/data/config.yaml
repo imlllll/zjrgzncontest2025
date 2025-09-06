@@ -1,0 +1,8 @@
+privacy_rules:
+  - pattern: "private_*"
+    level: "private"
+  - pattern: "internal_*"
+    level: "internal"
+  - pattern: "public_*"
+    level: "public"
+default_level: "private"
